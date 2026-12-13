@@ -1,0 +1,25 @@
+{
+  "catalogFormatVersion": 1,
+  "designs": [
+    {
+      "id": "cinematic-kapitel01",
+      "name": "Cinematic Steampunk – Kapitel 1",
+      "description": "Kumulatives Cinematic-Grafikpaket für Die Werkstatt des Uhrmachers mit Kapitel 1, Kapitel 10 und 21 neuen Raumgrafiken für Tag 8 bis 24.",
+      "author": "Adventure24",
+      "storyId": "uhrmacher_werkstatt",
+      "official": true,
+      "versions": [
+        {
+          "version": "0.16.0",
+          "packageFormatVersion": 1,
+          "minimumAppVersionCode": 27,
+          "downloadUrl": "https://github.com/Atrandor/adventure24-graphics/releases/download/graphics-cinematic-kapitel01-v0.16.0/Cinematic-Kapitel01-0.16.0.zip",
+          "sizeBytes": 32775561,
+          "sha256": "b580d4086c38a98bc190a63b5da4ec215c61def4c9aadfef1eb8595d95601dac",
+          "publishedOn": "2026-12-13",
+          "changes": "21 neue Raumgrafiken für Tage 8 bis 24; kumulativ mit den bisherigen Cinematic-Medien und den Tag-20-Kelleransichten."
+        }
+      ]
+    }
+  ]
+}
