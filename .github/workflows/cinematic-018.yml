@@ -1,0 +1,27 @@
+name: Distribute Cinematic 0.18.0
+on:
+  push:
+    branches: ['distribution/cinematic-0.18.0']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the approved ZIP
+        run: |
+          cat parts/part-* > cinematic-kapitel01-0.18.0.zip
+          echo 'a3072722eccb7ea4f0345ad0f56d6488be9f884d460c745136e4b2ae6a4ee171  cinematic-kapitel01-0.18.0.zip' | sha256sum -c -
+          unzip -tq cinematic-kapitel01-0.18.0.zip
+      - name: Publish only the verified package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create graphics-cinematic-kapitel01-v0.18.0 cinematic-kapitel01-0.18.0.zip --target b4a0f7c9329503abba04a439b4b70a6155074014 --latest=false --title "Cinematic 0.18.0" --notes "Tag 2 und 16 · 82 Bildzuordnungen · ab Android-Build 28."
+      - name: Check anonymous download
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors 'https://github.com/Atrandor/adventure24-graphics/releases/download/graphics-cinematic-kapitel01-v0.18.0/cinematic-kapitel01-0.18.0.zip' -o check.zip
+          cmp cinematic-kapitel01-0.18.0.zip check.zip
