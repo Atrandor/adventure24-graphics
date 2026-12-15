@@ -4,7 +4,7 @@
     {
       "id": "cinematic-kapitel01",
       "name": "Cinematic Steampunk – Kapitel 1",
-      "description": "Kumulatives Cinematic-Grafikpaket für Die Werkstatt des Uhrmachers mit Kapitel 1, Kapitel 10 und 21 neuen Raumgrafiken für Tag 8 bis 24.",
+      "description": "Kumulatives Cinematic-Grafikpaket für Die Werkstatt des Uhrmachers mit Detailansichten für Tag 1, 2, 10 und 16 sowie 21 Raumansichten für Tag 8 bis 24.",
       "author": "Adventure24",
       "storyId": "uhrmacher_werkstatt",
       "official": true,
@@ -18,6 +18,16 @@
           "sha256": "b580d4086c38a98bc190a63b5da4ec215c61def4c9aadfef1eb8595d95601dac",
           "publishedOn": "2026-12-13",
           "changes": "21 neue Raumgrafiken für Tage 8 bis 24; kumulativ mit den bisherigen Cinematic-Medien und den Tag-20-Kelleransichten."
+        },
+        {
+          "version": "0.18.0",
+          "packageFormatVersion": 1,
+          "minimumAppVersionCode": 28,
+          "downloadUrl": "https://github.com/Atrandor/adventure24-graphics/releases/download/graphics-cinematic-kapitel01-v0.18.0/cinematic-kapitel01-0.18.0.zip",
+          "sizeBytes": 39163327,
+          "sha256": "a3072722eccb7ea4f0345ad0f56d6488be9f884d460c745136e4b2ae6a4ee171",
+          "publishedOn": "2026-12-15",
+          "changes": "Tag 2 mit dynamischem Gasverteiler und Werkzeugschrank. Tag 16 mit Reflexionshalter, Arzneikästchen und Gegengewichts-Herz. Alle bisherigen Motive bleiben enthalten."
         }
       ]
     }
